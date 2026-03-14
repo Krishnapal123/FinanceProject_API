@@ -1,0 +1,303 @@
+﻿using FinEaseIndia.Models;
+using FinEaseIndia.MongoDbContext;
+using Management.Properties.AESCrypto;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Configuration;
+using MongoDB.Driver;
+
+namespace FinEaseIndia.Controllers
+{
+    public class LoanController : ControllerBase
+    {
+        private readonly MongoContext _context;
+
+        public LoanController(MongoContext context)
+        {
+            _context = context;
+        }
+
+        [Route("api/Loan/Register")]
+        [HttpPost]
+        public async Task<IActionResult> Register([FromBody] User model)
+        {
+            try
+            {
+                var userCollection = _context.Users;
+
+                var existingUser = userCollection.Find(u => u.Email == model.Email).FirstOrDefault();
+                if (existingUser != null)
+                {
+                    return BadRequest(new { Message = "Email already registered." });
+                }
+
+                // Hash password
+                string passwordHash = BCrypt.Net.BCrypt.HashPassword(model.Password);
+
+                var newUser = new User
+                {
+                    FirstName = model.FirstName,
+                    LastName = model.LastName,
+                    PhoneNumber = model.PhoneNumber,
+                    Email = model.Email,
+                    Address = model.Address,
+                    Password = passwordHash,
+                    Role = string.IsNullOrEmpty(model.Role) ? "User" : model.Role
+                };
+
+                await userCollection.InsertOneAsync(newUser);
+
+                return Ok(new
+                {
+                    Message = $"{newUser.Role} registered successfully!",
+                    User = newUser
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new
+                {
+                    Message = "An error occurred while registering the user.",
+                    Error = ex.Message
+                });
+            }
+        }
+
+
+        [Route("api/Loan/Login")]
+        [HttpGet]
+        public async Task<IActionResult> Login(string Email, string Password)
+        {
+            try
+            {
+                var user = await _context.Users.Find(u => u.Email == Email).FirstOrDefaultAsync();
+                string message = "";
+
+                if (user == null)
+                {
+                    message = "Email not found";
+                    return Ok(new { message });
+                }
+                else if (!BCrypt.Net.BCrypt.Verify(Password, user.Password))
+                {
+                    message = "Invalid password";
+                    return Ok(new { message });
+                }
+                else
+                {
+                    var secureToken = TokenService.GenerateToken(user.Email, user.Role);
+
+                    message = user.Role?.ToLower() == "admin"
+                        ? "Admin login successful!"
+                        : "User login successful!";
+
+                    return Ok(new
+                    {
+                        message,
+                        role = user.Role,
+                        token = secureToken,
+                        user
+                    });
+                }
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new { Message = "Error during login", Error = ex.Message });
+            }
+        }
+
+
+        [Route("api/Loan/CreateLoan")]
+        [HttpPost]
+        public async Task<IActionResult> CreateLoan([FromBody] ApplyForLoan loan)
+        {
+            try
+            {
+                if (loan == null)
+                    return BadRequest("Loan details are required.");
+
+                await _context.applyloan.InsertOneAsync(loan);
+
+                return Ok(new
+                {
+                    Message = "Loan application submitted successfully!",
+                    Data = loan
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while creating the loan.", Error = ex.Message });
+            }
+        }
+
+        [Route("api/Loan/GetAllLoans")]
+        [HttpGet]
+        public async Task<IActionResult> GetAllLoans()
+        {
+            try
+            {
+                var loans = await _context.applyloan.Find(_ => true).ToListAsync();
+                return Ok(loans);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while retrieving loans.", Error = ex.Message });
+            }
+        }
+
+        [Route("api/Loan/AddLoanSolution")]
+        [HttpPost]
+        public async Task<IActionResult> AddLoanSolution([FromBody] LoanSolution solution)
+        {
+            try
+            {
+                if (solution == null)
+                    return BadRequest("Loan solution data is required.");
+
+                solution.CreatedDate = DateTime.UtcNow;
+
+                await _context.loanSolutions.InsertOneAsync(solution);
+
+                return Ok(new
+                {
+                    Message = "Loan solution added successfully!",
+                    Data = solution
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while adding the loan solution.", Error = ex.Message });
+            }
+        }
+
+
+        [Route("api/Loan/GetAllLoanSolutions")]
+        [HttpGet]
+        public async Task<IActionResult> GetAllLoanSolutions()
+        {
+            try
+            {
+                var solutions = await _context.loanSolutions.Find(_ => true).ToListAsync();
+
+                if (solutions == null || !solutions.Any())
+                    return NotFound("No loan solutions found.");
+
+                return Ok(new
+                {
+                    Message = "Loan solutions retrieved successfully!",
+                    Data = solutions
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while fetching loan solutions.", Error = ex.Message });
+            }
+        }               
+
+
+        [Route("api/Loan/AddFinancialInsight")]
+        [HttpPost]
+        public async Task<IActionResult> AddFinancialInsight([FromBody] FinancialInsight insight)
+        {
+            try
+            {
+                if (insight == null)
+                    return BadRequest("Financial insight data is required.");
+
+                insight.CreatedDate = DateTime.UtcNow;
+
+                await _context.financialInsights.InsertOneAsync(insight);
+
+                return Ok(new
+                {
+                    Message = "Financial insight added successfully!",
+                    Data = insight
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while adding the financial insight.", Error = ex.Message });
+            }
+        }
+
+        [Route("api/Loan/GetAllInsights")]
+        [HttpGet]
+        public async Task<IActionResult> GetAllInsights()
+        {
+            try
+            {
+                var insights = await _context.financialInsights.Find(_ => true).ToListAsync();
+                return Ok(insights);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while retrieving financial insights.", Error = ex.Message });
+            }
+        }
+
+        [Route("api/Loan/AddContact")]
+        [HttpPost]
+        public async Task<IActionResult> AddContact([FromBody] ContactUs contact)
+        {
+            try
+            {
+                if (contact == null)
+                    return BadRequest("Contact details are required.");
+
+                contact.CreatedDate = DateTime.UtcNow;
+
+                await _context.contactUs.InsertOneAsync(contact);
+
+                return Ok(new
+                {
+                    Message = "Contact form submitted successfully!",
+                    Data = contact
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while submitting the contact form.", Error = ex.Message });
+            }
+        }
+
+        [Route("api/Loan/AddFinancialPartner")]
+        [HttpPost]
+        public async Task<IActionResult> AddFinancialPartner([FromBody] FinancialPartner partner)
+        {
+            try
+            {
+                if (partner == null)
+                    return BadRequest("Financial partner data is required.");
+
+                partner.CreatedDate = DateTime.UtcNow;
+
+                await _context.financialPartners.InsertOneAsync(partner);
+
+                return Ok(new
+                {
+                    Message = "Financial partner added successfully!",
+                    Data = partner
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while adding the financial partner.", Error = ex.Message });
+            }
+        }
+
+        [Route("api/Loan/GetAllFinancialPartners")]
+        [HttpGet]
+        public async Task<IActionResult> GetAllFinancialPartners()
+        {
+            try
+            {
+                var partners = await _context.financialPartners.Find(_ => true).ToListAsync();
+                return Ok(partners);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { Message = "An error occurred while retrieving financial partners.", Error = ex.Message });
+            }
+        }
+    }
+}

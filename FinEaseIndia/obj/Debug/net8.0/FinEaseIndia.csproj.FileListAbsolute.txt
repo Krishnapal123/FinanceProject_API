@@ -1,0 +1,200 @@
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\appsettings.Development.json
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\appsettings.json
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.staticwebassets.endpoints.json
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.exe
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.deps.json
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.runtimeconfig.json
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.pdb
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\BCrypt.Net-Next.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\DnsClient.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\MongoDB.Bson.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\MongoDB.Driver.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\SharpCompress.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Snappier.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Krishna Project\FinEaseIndia\bin\Debug\net8.0\ZstdSharp.dll
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.AssemblyReference.cache
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.GeneratedMSBuildEditorConfig.editorconfig
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfoInputs.cache
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfo.cs
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.CoreCompileInputs.cache
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cs
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cache
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\scopedcss\bundle\FinEaseIndia.styles.css
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\staticwebassets.development.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseI.913F5F46.Up2Date
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.dll
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\refint\FinEaseIndia.dll
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.pdb
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.genruntimeconfig.cache
+E:\Krishna Project\FinEaseIndia\obj\Debug\net8.0\ref\FinEaseIndia.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.staticwebassets.endpoints.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.exe
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.deps.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.runtimeconfig.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.pdb
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\DnsClient.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\MongoDB.Bson.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\MongoDB.Driver.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\SharpCompress.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Snappier.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\bin\Debug\net8.0\ZstdSharp.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfo.cs
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\scopedcss\bundle\FinEaseIndia.styles.css
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseI.913F5F46.Up2Date
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\refint\FinEaseIndia.dll
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.pdb
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.genruntimeconfig.cache
+C:\Users\Admin\Downloads\FinEaseIndia_06032026\FinEaseIndia\obj\Debug\net8.0\ref\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\appsettings.Development.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\appsettings.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.staticwebassets.endpoints.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.exe
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.deps.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.runtimeconfig.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.pdb
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\BCrypt.Net-Next.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\DnsClient.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\MongoDB.Bson.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\MongoDB.Driver.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\SharpCompress.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Snappier.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\bin\Debug\net8.0\ZstdSharp.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.AssemblyReference.cache
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.GeneratedMSBuildEditorConfig.editorconfig
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfoInputs.cache
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfo.cs
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.CoreCompileInputs.cache
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cs
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cache
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\scopedcss\bundle\FinEaseIndia.styles.css
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\staticwebassets.development.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseI.913F5F46.Up2Date
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\refint\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.pdb
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.genruntimeconfig.cache
+F:\KRISHNA Main Projects_Final\New_FinEaseIndia\FinEaseIndia\obj\Debug\net8.0\ref\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\appsettings.Development.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\appsettings.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.staticwebassets.endpoints.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.exe
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.deps.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.runtimeconfig.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\FinEaseIndia.pdb
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\BCrypt.Net-Next.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\DnsClient.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\MongoDB.Bson.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\MongoDB.Driver.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\SharpCompress.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Snappier.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\bin\Debug\net8.0\ZstdSharp.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.AssemblyReference.cache
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.GeneratedMSBuildEditorConfig.editorconfig
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfoInputs.cache
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.AssemblyInfo.cs
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.csproj.CoreCompileInputs.cache
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cs
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.MvcApplicationPartsAssemblyInfo.cache
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\scopedcss\bundle\FinEaseIndia.styles.css
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.development.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseI.913F5F46.Up2Date
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\refint\FinEaseIndia.dll
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.pdb
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\FinEaseIndia.genruntimeconfig.cache
+F:\KRISHNA Main Projects_Final\FinEaseIndia_11032026\FinEaseIndia\obj\Debug\net8.0\ref\FinEaseIndia.dll

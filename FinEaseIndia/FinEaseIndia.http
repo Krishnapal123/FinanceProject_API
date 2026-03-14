@@ -1,0 +1,6 @@
+@FinEaseIndia_HostAddress = http://localhost:5118
+
+GET {{FinEaseIndia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

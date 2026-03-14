@@ -1,0 +1,316 @@
+[
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "AddContact",
+    "RelativePath": "api/Loan/AddContact",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contact",
+        "Type": "FinEaseIndia.Models.ContactUs",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "AddFinancialInsight",
+    "RelativePath": "api/Loan/AddFinancialInsight",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "insight",
+        "Type": "FinEaseIndia.Models.FinancialInsight",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "AddFinancialPartner",
+    "RelativePath": "api/Loan/AddFinancialPartner",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "partner",
+        "Type": "FinEaseIndia.Models.FinancialPartner",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "AddLoanSolution",
+    "RelativePath": "api/Loan/AddLoanSolution",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "solution",
+        "Type": "FinEaseIndia.Models.LoanSolution",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "CreateLoan",
+    "RelativePath": "api/Loan/CreateLoan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loan",
+        "Type": "FinEaseIndia.Models.ApplyForLoan",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "EditUser",
+    "RelativePath": "api/Loan/EditUser",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "model",
+        "Type": "FinEaseIndia.Models.UserDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllContacts",
+    "RelativePath": "api/Loan/GetAllContacts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllContactStatuses",
+    "RelativePath": "api/Loan/GetAllContactStatuses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllFinancialPartners",
+    "RelativePath": "api/Loan/GetAllFinancialPartners",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllInsights",
+    "RelativePath": "api/Loan/GetAllInsights",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllLoans",
+    "RelativePath": "api/Loan/GetAllLoans",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllLoanSolutions",
+    "RelativePath": "api/Loan/GetAllLoanSolutions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "GetAllUsers",
+    "RelativePath": "api/Loan/GetAllUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "Login",
+    "RelativePath": "api/Loan/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "Register",
+    "RelativePath": "api/Loan/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "FinEaseIndia.Models.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "ResetPassword",
+    "RelativePath": "api/Loan/ResetPassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "FinEaseIndia.Models.ResetPassword",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "SendOtp",
+    "RelativePath": "api/Loan/SendOtp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "UpdateApplyLoanStatus",
+    "RelativePath": "api/Loan/UpdateApplyLoanStatus",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LoanId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "request",
+        "Type": "FinEaseIndia.Models.UpdateStatusRequestForAdmin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "UpdateContactStatus",
+    "RelativePath": "api/Loan/UpdateContactStatus",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contactId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/Loan/UpdateStatus",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contactId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "request",
+        "Type": "FinEaseIndia.Models.UpdateStatusRequestForAdmin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FinEaseIndia.Controllers.LoanController",
+    "Method": "UpdateStatusofLoan",
+    "RelativePath": "api/Loan/UpdateStatusofLoan",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LoanId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
